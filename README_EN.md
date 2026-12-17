@@ -8,9 +8,11 @@
 
 ---
 
-## How It Looks (Quiet Single Dot by Default · Divider Only When Shifting)
+## Real-World Demo (One Gentle Shift Hint → Auto-Silent Single Green Dot)
 
-![Xiaoling AI Gear - Quiet Green Light and Shift Hint Demo](./assets/demo-green-and-shift.svg)
+| Turn 1: Gentle save-quota hint (shown once) | Turn 2: Kept chatting without switching → silent single `🟢` |
+|---|---|
+| ![Turn 1: Save-quota shift hint](./assets/demo-shift-hint.jpg) | ![Turn 2: Cooldown single green dot](./assets/demo-green-cooldown.jpg) |
 
 ---
 
