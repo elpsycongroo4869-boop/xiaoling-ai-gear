@@ -10,9 +10,13 @@
 
 ## Real-World Demo (One Gentle Shift Hint → Auto-Silent Single Green Dot)
 
-| Turn 1: Gentle save-quota hint (shown once) | Turn 2: Kept chatting without switching → silent single `🟢` |
-|---|---|
-| ![Turn 1: Save-quota shift hint](./assets/demo-shift-hint.jpg) | ![Turn 2: Cooldown single green dot](./assets/demo-green-cooldown.jpg) |
+**Turn 1: Casual chat on a heavy tier — shows one gentle `---` + `⏭️` save-quota hint**
+
+![Turn 1: Save-quota shift hint](./assets/demo-shift-hint.jpg)
+
+**Turn 2: Kept chatting without switching — auto-silences and leaves only one quiet `🟢`**
+
+![Turn 2: Cooldown single green dot](./assets/demo-green-cooldown.jpg)
 
 ---
 
