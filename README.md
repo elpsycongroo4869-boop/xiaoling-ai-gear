@@ -62,13 +62,50 @@
 
 ---
 
-## 支持平台与 1 分钟安装
+## 30 秒小白安装（完全不用懂代码、不用找文件夹）
 
-| 平台 | 目录 | 覆盖档位 | 安装方式 |
+选你平时在用的工具，照着点就行：
+
+### 方式一：你在用 Google Antigravity 或 OpenAI Codex（直接让 AI 自己装！）
+
+你**什么文件夹都不用找**，直接把下面这句话复制发给你的 AI，它自己就会帮你装好：
+
+```text
+请帮我安装这个开源项目里的 AI 换挡灯规则和说明书：
+https://github.com/elpsycongroo4869-boop/ai-gear-advisor
+请按你当前的平台，直接把对应的规则装到我的全局配置里，装好后告诉我一声就行。
+```
+
+装完后，新开一个对话随便聊一句，最下面亮出 `🟢` 就成功了！
+
+---
+
+### 方式二：你在用 Google Gemini（网页版 / 手机 App）
+
+1. 点这里打开规则全文：[👉 点我打开 Gemini 规则](./gemini/custom-instructions.md)，点击页面右上角的 **复制按钮**。
+2. 打开 Gemini 网页或 App → 点开 **设置（Settings）→ 已保存的信息（Saved Info / 自定义指令）**（或者点进你常用的 **Gem → 编辑指令**）。
+3. 把刚才复制的内容**粘贴进去并保存**，完成！
+
+---
+
+### 方式三：你在用 ChatGPT（网页版 / 手机 App）
+
+1. 点这里打开规则全文：[👉 点我打开通用规则](./codex/AGENTS.md)，点击页面右上角的 **复制按钮**。
+2. 打开 ChatGPT → 点头像 → **个性化（Personalization）→ 自定义指令（Custom Instructions）**。
+3. **粘贴进去并保存**（第 5 条里的模型名随缘保留或改成你常用的即可），完成！
+
+---
+
+<details>
+<summary>👨‍💻 开发者手动安装路径（普通用户不用点开）</summary>
+
+| 平台 | 目录 | 覆盖档位 | 手动路径 |
 |---|---|---|---|
-| **Google Antigravity** | [`antigravity/`](./antigravity/) | `Hydrogen / Neon / Carbon / Orchestrator` × `Low ~ Extra` | 将 `gear-advisor-rule.md` 放入 `~/.gemini/config/rules/`；将 `SKILL.md` 放入 `~/.gemini/config/skills/antigravity-gear-advisor/` |
-| **OpenAI Codex** | [`codex/`](./codex/) | `Luna / Terra / Sol / Astra` × `Low(Light) ~ Ultra` | 将 `AGENTS.md` 内容追加到 `~/.codex/AGENTS.md`（或项目根目录 `AGENTS.md`）；按需参考 `SKILL.md` |
-| **Google Gemini（网页/App/Gem）** | [`gemini/`](./gemini/) | `Fast / Auto`、`Thinking`、`Pro / 重度推理` | 复制 `custom-instructions.md` 粘贴进 Gemini 的「已保存的信息 / 自定义指令」或任意 Gem 的指令框即可 |
+| **Google Antigravity** | [`antigravity/`](./antigravity/) | `Hydrogen / Neon / Carbon / Orchestrator` × `Low ~ Extra` | `gear-advisor-rule.md` → `~/.gemini/config/rules/`；`SKILL.md` → `~/.gemini/config/skills/antigravity-gear-advisor/` |
+| **OpenAI Codex** | [`codex/`](./codex/) | `Luna / Terra / Sol / Astra` × `Low(Light) ~ Ultra` | 将 `AGENTS.md` 追加到 `~/.codex/AGENTS.md`（或项目根目录 `AGENTS.md`）；按需参考 `SKILL.md` |
+| **Google Gemini** | [`gemini/`](./gemini/) | `Fast / Auto`、`Thinking`、`Pro / 重度推理` | 粘贴 `custom-instructions.md` 至「已保存的信息」或 Gem 指令框 |
+
+</details>
 
 ---
 

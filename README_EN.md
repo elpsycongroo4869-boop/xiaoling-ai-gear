@@ -51,13 +51,50 @@ For everyday users, the real pain isn't just saving tokens — it's **model-sele
 
 ---
 
-## Supported Platforms (1-Minute Setup)
+## 30-Second Setup (Zero Coding, No Folders Needed)
 
-| Platform | Folder | Covered Tiers | Setup |
+Pick the AI app you use and follow the simple clicks below:
+
+### Option 1: Using Google Antigravity or OpenAI Codex (Let Your AI Install It!)
+
+You **don't need to touch any folders or commands**. Just copy and send this message to your AI:
+
+```text
+Please install the AI Gear Advisor rule and guide from this repo for me:
+https://github.com/elpsycongroo4869-boop/ai-gear-advisor
+Install the matching files for your current platform into my global config and let me know when it's ready.
+```
+
+Start a new chat — once you see a tiny `🟢` at the bottom of the reply, you're all set!
+
+---
+
+### Option 2: Using Google Gemini (Web / Mobile App)
+
+1. Click here to open the rule: [👉 Open Gemini Rule](./gemini/custom-instructions.md), then click the **Copy** button at the top-right.
+2. Open Gemini → go to **Settings → Saved Info** (or open your favorite **Gem → Edit instructions**).
+3. **Paste and Save** — done!
+
+---
+
+### Option 3: Using ChatGPT (Web / Mobile App)
+
+1. Click here to open the rule: [👉 Open Rule](./codex/AGENTS.md), then click the **Copy** button at the top-right.
+2. Open ChatGPT → click your profile icon → **Personalization → Custom Instructions**.
+3. **Paste and Save** — done!
+
+---
+
+<details>
+<summary>👨‍💻 Manual Paths for Developers (Everyday users can skip this)</summary>
+
+| Platform | Folder | Covered Tiers | Manual Path |
 |---|---|---|---|
-| **Google Antigravity** | [`antigravity/`](./antigravity/) | `Hydrogen / Neon / Carbon / Orchestrator` × `Low–Extra` | Copy `gear-advisor-rule.md` to `~/.gemini/config/rules/` and `SKILL.md` to `~/.gemini/config/skills/antigravity-gear-advisor/` |
+| **Google Antigravity** | [`antigravity/`](./antigravity/) | `Hydrogen / Neon / Carbon / Orchestrator` × `Low–Extra` | `gear-advisor-rule.md` → `~/.gemini/config/rules/`; `SKILL.md` → `~/.gemini/config/skills/antigravity-gear-advisor/` |
 | **OpenAI Codex** | [`codex/`](./codex/) | `Luna / Terra / Sol / Astra` × `Low(Light)–Ultra` | Append `AGENTS.md` to `~/.codex/AGENTS.md` (or repo root `AGENTS.md`); optional `SKILL.md` |
-| **Google Gemini (Web / App / Gem)** | [`gemini/`](./gemini/) | `Fast / Auto`, `Thinking`, `Pro / Heavy` | Paste `custom-instructions.md` into Gemini Saved Info / Custom Instructions or any Gem |
+| **Google Gemini** | [`gemini/`](./gemini/) | `Fast / Auto`, `Thinking`, `Pro / Heavy` | Paste `custom-instructions.md` into Gemini Saved Info or Gem Instructions |
+
+</details>
 
 ---
 
