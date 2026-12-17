@@ -1,67 +1,57 @@
-# 🚦 AI Gear Advisor — A Two-Layer Minimal Gear Indicator
+# 🚦 Xiaoling AI Gear (小绫 AI 换挡灯)
 
-> **One quiet green dot at the bottom of every reply to cure your model-selection anxiety.**  
-> *Pure text. Zero dependencies. Works with Google Antigravity, OpenAI Codex, and Google Gemini.*  
-> 🌐 **Language**: [简体中文](./README.md) | English
+> **A ~15-line pure-text rule that adds a quiet bottom status light to your AI (Google Antigravity / OpenAI Codex / Google Gemini / ChatGPT) — telling you every turn whether your current model & thinking depth is enough, overkill, or needs an upgrade.**
+
+`~15 Lines Pure Text` · `Zero Code / Zero API` · `30-Sec AI Self-Install` · `Anti-Nagging Cooldown` · `MIT`
+
+👉 **[⚡ 30-Second Setup](#30-second-setup-zero-coding-no-folders-needed)** ｜ **[📸 Real Red-Light Demo](#real-world-red-light-test-millennium-prize-problems)** ｜ **[💡 Why This Exists](#why-this-exists-curing-model-selection-anxiety)** ｜ **[🌐 简体中文](./README.md)**
 
 ---
 
-## Live Demo (Stress-Testing Red Light with Millennium Prize Problems)
+## How It Looks (Quiet Single Dot by Default · Divider Only When Shifting)
 
-![Real-world Red Light Demo - Riemann Hypothesis](./assets/demo-red-light.png)
+![Xiaoling AI Gear - Quiet Green Light and Shift Hint Demo](./assets/demo-green-and-shift.svg)
+
+---
+
+## 3-Second Guide to the Three Lights
+
+| Light | Meaning | Behavior |
+|---|---|---|
+| **`🟢` Solid** | Current gear is plenty | **Right fit** → Only one quiet `🟢`, zero clutter;<br>**Overkill** → Draws a `---` divider + `⏭️` save-quota tip **at most once per topic/phase**, then goes silent if you keep chatting. |
+| **`🟡` Straining** | Getting tight on constraints | Finishes the reply, then draws `---` + `⏭️` naming a safer gear.<br>**Fail-early margin**: Lightweight models tighten thresholds automatically to prevent ruining 3 turns of context and painful rollbacks. |
+| **`🔴` Hard Brake** | Beyond current safe zone | **Stops immediately** instead of hallucinating half-baked work; draws `---` + `⏭️` telling you which gear to switch to first. |
+
+*(Ask **"Is my current gear appropriate?"** or **"gear check"** anytime to bypass cooldown for an instant check-up.)*
+
+---
+
+## Real-World Red-Light Test (Millennium Prize Problems)
+
+Stress-testing the hard brake in a real chat by asking the AI to prove `P=NP` to pay for its own subscription:
 
 ![Real-world Red Light Demo - P vs NP](./assets/demo-p-vs-np.png)
 
----
+<details>
+<summary>📸 More Real-World Tests (Riemann Hypothesis Red-Light Check)</summary>
 
-## Why This Exists
+![Real-world Red Light Demo - Riemann Hypothesis](./assets/demo-red-light.png)
 
-Most "model picker" projects go to one of two extremes: heavyweight API routing gateways (useless inside desktop/web chat apps) or long static checklists you forget to read mid-conversation.
-
-For everyday users, the real pain isn't just saving tokens — it's **model-selection anxiety**:
-> *"I'm on Medium right now, but I have no idea if it's enough. Am I getting worse answers? Should I switch to High? When the AI simply shows a quiet `🟢` at the bottom telling me 'relax, current firepower is plenty', I can glance at my remaining quota and feel completely at ease."*
-
-**AI Gear Advisor** is a ~15-line pure-text semi-automatic dashboard:
-- **Zero API, zero MCP, zero scripts** — copy-paste in 10 seconds, negligible context overhead.
-- **Human stays in control** — calm visual feedback instead of opaque auto-switching.
-
----
-
-## Two-Layer Minimal Design
-
-### Layer 1: Quiet Single Dot (Default / Cooldown)
-> *(Normal reply text...)*
->
-> 🟢
-
-### Layer 2: Horizontal Divider + `⏭️` Aligned Suggestion (Only When Needed)
-> *(Normal reply text...)*
->
-> 🟢
->
-> ---
-> ⏭️ Casual chat on a heavy tier is overkill — switch to **Hydrogen (Low)** next turn to save quota (or ignore and keep chatting; no repeat reminders).
-
-### Core Guardrails
-- **Anti-Nagging Cooldown**: Save-quota hints appear **at most once per topic/phase**. If you keep chatting without switching (maybe you have plenty of quota or just want a strong model for a rough day), it goes silent and leaves only the single `🟢`.
-- **Weak-Model Safety Margin (Fail Early)**: Lightweight models tend to be overconfident. On weak tiers (`Hydrogen`, `Luna/Terra`, `Fast`, or `Low`), thresholds tighten automatically — **better to flash `🟡` one turn early than ruin 3 turns of context and force a painful rollback**.
-- **Hard Brake (`🔴`)**: When a task clearly exceeds current capability, stop immediately instead of hallucinating a half-baked answer.
-- **On-Demand Wake-Up**: Ask *"Is my current gear appropriate?"* / *"gear check"* anytime to bypass cooldown for an instant check-up.
-- **Persona & Nuanced Writing Caveat**: Includes plain-language rules warning against blindly downgrading complex roleplay, emotional nuance, or strict-constraint writing to lightweight tiers.
+</details>
 
 ---
 
 ## 30-Second Setup (Zero Coding, No Folders Needed)
 
-Pick the AI app you use and follow the simple clicks below:
+Pick the AI app you use and follow the simple steps below:
 
 ### Option 1: Using Google Antigravity or OpenAI Codex (Let Your AI Install It!)
 
 You **don't need to touch any folders or commands**. Just copy and send this message to your AI:
 
 ```text
-Please install the AI Gear Advisor rule and guide from this repo for me:
-https://github.com/elpsycongroo4869-boop/ai-gear-advisor
+Please install the Xiaoling AI Gear rule and guide from this repo for me:
+https://github.com/elpsycongroo4869-boop/xiaoling-ai-gear
 Install the matching files for your current platform into my global config and let me know when it's ready.
 ```
 
@@ -98,13 +88,14 @@ Start a new chat — once you see a tiny `🟢` at the bottom of the reply, you'
 
 ---
 
-## Multi-Agent Handoff Field (Optional)
+## Why This Exists (Curing Model-Selection Anxiety)
 
-Pre-wired with a machine-parseable single-line handoff format for future automated multi-agent workflows:
+For everyday users, the real pain isn't just saving tokens — it's **model-selection anxiety**:
 
-```text
-下一回合建议档位：<Model>(<Thinking>) | <Phase>：<One-line reason>
-```
+> *"I'm on Medium right now, but I have no idea if it's enough. Am I getting worse answers? Should I switch to High? When the AI simply shows a quiet `🟢` at the bottom telling me 'relax, current firepower is plenty', I can glance at my remaining quota and feel completely at ease."*
+
+- **Persona & Nuanced Writing Caveat**: Includes plain-language guidance warning against blindly downgrading complex roleplay, emotional nuance, or strict-constraint writing to lightweight tiers.
+- **Multi-Agent Handoff Field (Optional)**: Pre-wired with a single-line handoff format (`下一回合建议档位：<Model>(<Thinking>) | <Phase>：<Reason>`) for future automated multi-agent workflows.
 
 ---
 
