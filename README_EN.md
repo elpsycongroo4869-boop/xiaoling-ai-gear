@@ -6,9 +6,11 @@
 
 ---
 
-## Live Demo (Stress-Testing Red Light with the Riemann Hypothesis)
+## Live Demo (Stress-Testing Red Light with Millennium Prize Problems)
 
-![Real-world Red Light Demo](./assets/demo-red-light.png)
+![Real-world Red Light Demo - Riemann Hypothesis](./assets/demo-red-light.png)
+
+![Real-world Red Light Demo - P vs NP](./assets/demo-p-vs-np.png)
 
 ---
 

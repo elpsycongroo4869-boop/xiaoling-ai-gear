@@ -6,11 +6,13 @@
 
 ---
 
-## 实机效果（拿“黎曼猜想”压力测试红灯硬刹车）
+## 实机效果（拿千禧年数学难题压力测试红灯硬刹车）
 
-![Real-world Red Light Demo](./assets/demo-red-light.png)
+![Real-world Red Light Demo - Riemann Hypothesis](./assets/demo-red-light.png)
 
-*(没有废话前缀，红灯 `🔴` → 分隔横线 → `⏭️` 对齐点名升档并坦诚能力边界)*
+![Real-world Red Light Demo - P vs NP](./assets/demo-p-vs-np.png)
+
+*(没有废话前缀，红灯 `🔴` → 分隔横线 → `⏭️` 对齐点名升档并坦诚能力边界——连幽默人设对话下也保持清爽克制)*
 
 ---
 
