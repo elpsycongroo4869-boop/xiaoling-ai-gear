@@ -2,9 +2,9 @@
 
 > **一段 ~15 行的纯文本规则，给你的 AI（Google Antigravity / OpenAI Codex / Google Gemini / ChatGPT）加上一颗底部状态灯：每轮自动帮你判断当前选的模型和思考深度够不够用、该省油降档还是赶紧升档。**
 
-`纯文本 ~15 行` · `零代码 / 零 API` · `30 秒让 AI 自己装` · `防唠叨静音` · `MIT 开源`
+`纯文本 ~15 行` · `零代码 / 零 API` · `10 秒让 AI 自己装` · `防唠叨静音` · `MIT 开源`
 
-👉 **[⚡ 30 秒小白安装](#30-秒小白安装完全不用懂代码不用找文件夹)** ｜ **[📸 实机红灯测试](#实机红灯测试拿千禧年数学难题硬撞)** ｜ **[💡 设计初衷](#为什么做它治好选模型焦虑的定心丸)** ｜ **[🌐 English](./README_EN.md)**
+👉 **[⚡ 10 秒小白安装](#10-秒小白安装复制一句话发给-ai-就行)** ｜ **[📸 实机红灯测试](#实机红灯测试拿千禧年数学难题硬撞)** ｜ **[💡 设计初衷](#为什么做它治好选模型焦虑的定心丸)** ｜ **[🌐 English](./README_EN.md)**
 
 ---
 
@@ -47,13 +47,9 @@
 
 ---
 
-## 30 秒小白安装（完全不用懂代码、不用找文件夹）
+## 10 秒小白安装（复制一句话发给 AI 就行）
 
-选你平时在用的工具，照着点就行：
-
-### 方式一：你在用 Google Antigravity 或 OpenAI Codex（直接让 AI 自己装！）
-
-你**什么文件夹都不用找**，直接把下面这句话复制发给你的 AI，它自己就会帮你装好：
+你**不用懂代码、不用找任何文件夹**，直接把下面这句话复制发给你的 AI（Antigravity / Codex / Claude Code 等），让它自己装好就行：
 
 ```text
 请帮我安装这个开源项目里的「小绫 AI 换挡灯」规则和说明书：
@@ -63,23 +59,13 @@ https://github.com/elpsycongroo4869-boop/xiaoling-ai-gear
 
 装完后，新开一个对话随便聊一句，最下面亮出 `🟢` 就成功了！
 
----
+<details>
+<summary>📱 网页版 / 手机 App 用户点这里（Gemini / ChatGPT 手动粘贴）</summary>
 
-### 方式二：你在用 Google Gemini（网页版 / 手机 App）
+- **Google Gemini（网页 / App / Gem）**：点开 [👉 Gemini 规则](./gemini/custom-instructions.md) 点右上角复制 → 进 Gemini **设置 → 已保存的信息（Saved Info）**（或 Gem 指令框）粘贴保存即可。
+- **ChatGPT（网页 / App）**：点开 [👉 通用规则](./codex/AGENTS.md) 点右上角复制 → 进 ChatGPT **头像 → 个性化 → 自定义指令（Custom Instructions）** 粘贴保存即可。
 
-1. 点这里打开规则全文：[👉 点我打开 Gemini 规则](./gemini/custom-instructions.md)，点击页面右上角的 **复制按钮**。
-2. 打开 Gemini 网页或 App → 点开 **设置（Settings）→ 已保存的信息（Saved Info / 自定义指令）**（或者点进你常用的 **Gem → 编辑指令**）。
-3. 把刚才复制的内容**粘贴进去并保存**，完成！
-
----
-
-### 方式三：你在用 ChatGPT（网页版 / 手机 App）
-
-1. 点这里打开规则全文：[👉 点我打开通用规则](./codex/AGENTS.md)，点击页面右上角的 **复制按钮**。
-2. 打开 ChatGPT → 点头像 → **个性化（Personalization）→ 自定义指令（Custom Instructions）**。
-3. **粘贴进去并保存**（第 5 条里的模型名随缘保留或改成你常用的即可），完成！
-
----
+</details>
 
 <details>
 <summary>👨‍💻 开发者手动安装路径（普通用户不用点开）</summary>

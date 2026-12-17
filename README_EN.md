@@ -2,9 +2,9 @@
 
 > **A ~15-line pure-text rule that adds a quiet bottom status light to your AI (Google Antigravity / OpenAI Codex / Google Gemini / ChatGPT) — telling you every turn whether your current model & thinking depth is enough, overkill, or needs an upgrade.**
 
-`~15 Lines Pure Text` · `Zero Code / Zero API` · `30-Sec AI Self-Install` · `Anti-Nagging Cooldown` · `MIT`
+`~15 Lines Pure Text` · `Zero Code / Zero API` · `10-Sec AI Self-Install` · `Anti-Nagging Cooldown` · `MIT`
 
-👉 **[⚡ 30-Second Setup](#30-second-setup-zero-coding-no-folders-needed)** ｜ **[📸 Real Red-Light Demo](#real-world-red-light-test-millennium-prize-problems)** ｜ **[💡 Why This Exists](#why-this-exists-curing-model-selection-anxiety)** ｜ **[🌐 简体中文](./README.md)**
+👉 **[⚡ 10-Second Setup](#10-second-setup-just-send-one-message-to-your-ai)** ｜ **[📸 Real Red-Light Demo](#real-world-red-light-test-millennium-prize-problems)** ｜ **[💡 Why This Exists](#why-this-exists-curing-model-selection-anxiety)** ｜ **[🌐 简体中文](./README.md)**
 
 ---
 
@@ -47,13 +47,9 @@ Stress-testing the hard brake in a real chat by asking the AI to prove `P=NP` to
 
 ---
 
-## 30-Second Setup (Zero Coding, No Folders Needed)
+## 10-Second Setup (Just Send One Message to Your AI)
 
-Pick the AI app you use and follow the simple steps below:
-
-### Option 1: Using Google Antigravity or OpenAI Codex (Let Your AI Install It!)
-
-You **don't need to touch any folders or commands**. Just copy and send this message to your AI:
+**No coding, no folders, no commands.** Just copy and send this message to your AI (Antigravity / Codex / Claude Code):
 
 ```text
 Please install the Xiaoling AI Gear rule and guide from this repo for me:
@@ -63,23 +59,13 @@ Install the matching files for your current platform into my global config and l
 
 Start a new chat — once you see a tiny `🟢` at the bottom of the reply, you're all set!
 
----
+<details>
+<summary>📱 Using Gemini or ChatGPT Web / Mobile App? (Click to expand)</summary>
 
-### Option 2: Using Google Gemini (Web / Mobile App)
+- **Google Gemini (Web / App / Gem)**: Open [👉 Gemini Rule](./gemini/custom-instructions.md), copy it, and paste into **Settings → Saved Info** (or your Gem instructions).
+- **ChatGPT (Web / App)**: Open [👉 General Rule](./codex/AGENTS.md), copy it, and paste into **Profile → Personalization → Custom Instructions**.
 
-1. Click here to open the rule: [👉 Open Gemini Rule](./gemini/custom-instructions.md), then click the **Copy** button at the top-right.
-2. Open Gemini → go to **Settings → Saved Info** (or open your favorite **Gem → Edit instructions**).
-3. **Paste and Save** — done!
-
----
-
-### Option 3: Using ChatGPT (Web / Mobile App)
-
-1. Click here to open the rule: [👉 Open Rule](./codex/AGENTS.md), then click the **Copy** button at the top-right.
-2. Open ChatGPT → click your profile icon → **Personalization → Custom Instructions**.
-3. **Paste and Save** — done!
-
----
+</details>
 
 <details>
 <summary>👨‍💻 Manual Paths for Developers (Everyday users can skip this)</summary>
